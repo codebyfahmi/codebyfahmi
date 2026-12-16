@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="assets/fahmi-logo.png" alt="Fahmi Luthfi Alamri" width="180" />
+<img src="assets/fahmi-logo-new.png" alt="Fahmi Luthfi Alamri" width="600" />
  
 # Hi, I'm Fahmi 👋
  
