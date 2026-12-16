@@ -4,7 +4,7 @@
  
 # Hi, I'm Fahmi 👋
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0A5CFF&center=true&vCenter=true&width=620&lines=Freelance+IT+%26+Digital+Technology+Consultant;Web+Apps+%C2%B7+Dashboards+%C2%B7+API+Integration;AI+Assistants+%26+Workflow+Automation;13%2B+Years+Turning+Business+Needs+into+Software" alt="Freelance IT & Digital Technology Consultant" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0A5CFF&center=true&vCenter=true&width=620&lines=Freelance+IT+%26+Digital+Technology+Consultant;Web+Apps+%C2%B7+Dashboards+%C2%B7+API+Integration;AI+Assistants+%26+Workflow+Automation;19%2B+Years+Turning+Business+Needs+into+Software" alt="Freelance IT & Digital Technology Consultant" />
  
 **Freelance IT & Digital Technology Consultant** · 📍 Bekasi, Indonesia
  
