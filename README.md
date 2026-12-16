@@ -18,7 +18,7 @@
  
 ## 🧑‍💻 About Me
  
-- 🚀 **13+ years in IT**, from IT Support to Web Developer, Head of IT and Head of Digital & Technology, now working **freelance**
+- 🚀 **19+ years in IT**, from IT Support to Web Developer, Head of IT and Head of Digital & Technology, now working **freelance**
 - 🏗️ I design and build **web apps, internal systems, dashboards and monitoring tools**, and I write the code myself
 - 🔌 I connect systems: **third-party APIs, payment flows and bank integrations**
 - 🤖 These days I'm building **agentic AI assistants and workflow automation** for day-to-day operations
@@ -31,8 +31,8 @@
  
 | Area | Tools |
 |---|---|
-| **Languages & Web** | <img src="https://skillicons.dev/icons?i=php,js,html,css" alt="PHP, JavaScript, HTML, CSS" /> |
-| **Database & Backend** | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" alt="MySQL, PostgreSQL, Supabase" /> ![REST API](https://img.shields.io/badge/REST_API-00205B?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-00205B?style=flat-square) |
+| **Languages & Web** | <img src="https://skillicons.dev/icons?i=py,go,php,js,html,css" alt="Python, Go, PHP, JavaScript, HTML, CSS" /> |
+| **Database & Backend** | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,fastapi" alt="MySQL, PostgreSQL, Supabase, FastAPI" /> ![REST API](https://img.shields.io/badge/REST_API-00205B?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-00205B?style=flat-square) |
 | **Infrastructure** | <img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub" /> ![Server & VPS](https://img.shields.io/badge/Server_%26_VPS-00205B?style=flat-square) ![Hosting & DNS](https://img.shields.io/badge/Hosting_%26_DNS-00205B?style=flat-square) ![Networking](https://img.shields.io/badge/Networking_%28CCNA%29-00205B?style=flat-square&logo=cisco&logoColor=white) |
 | **AI & Automation** | ![ChatGPT](https://img.shields.io/badge/ChatGPT-0A5CFF?style=flat-square&logo=openai&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-0A5CFF?style=flat-square) ![WhatsApp](https://img.shields.io/badge/WhatsApp_AI-25D366?style=flat-square&logo=whatsapp&logoColor=white) ![Zoom API](https://img.shields.io/badge/Zoom_API-0B5CFF?style=flat-square&logo=zoom&logoColor=white) ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-0A5CFF?style=flat-square) |
 | **Digital & Business** | ![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=flat-square&logo=meta&logoColor=white) ![Conversion Tracking](https://img.shields.io/badge/Conversion_Tracking-00205B?style=flat-square) ![Analytics](https://img.shields.io/badge/Analytics-00205B?style=flat-square) ![CRM](https://img.shields.io/badge/CRM-00205B?style=flat-square) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white) |
@@ -45,7 +45,7 @@
 An agentic AI assistant powered by **Hermes** and **ChatGPT** that the team uses through WhatsApp. It reads email, sends reminders, helps draft presentations and reports, and acts on the main dashboard through integrations, including creating Zoom links via the **Zoom API**.
  
 ### 💳 System & Payment Integration (Shipping Company Ticketing)
-Integration work on the ticketing system of a national shipping company, including **direct banking integration with BNI**, payment-process work and technical coordination with partners.
+Integration work on the ticketing system of a national shipping company, including **direct integration with a national bank, without a payment gateway**, payment-process work and technical coordination with partners.
  
 ### 📊 Dashboards, Websites & Data Integration
 Websites, dashboards, monitoring systems and data pipelines for internal operations, marketing, media and events.
